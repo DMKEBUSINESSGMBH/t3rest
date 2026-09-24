@@ -2,6 +2,23 @@
 Changelog
 ----------
 
+v13.0.2 (24.09.2026)
+ * Cleanup
+ * Support für guzzlehttp 8.x
+
+v13.0.1 (12.02.2026)
+ * Cleanup
+
+v13.0.0 (27.10.2025)
+ * Unterstützung nur für TYPO3 Version 12.4 und 13.4
+
+v12.0.0 (11.03.2024)
+ * Unterstützung nur für TYPO3 Version 11.5 und 12.4
+
+v11.0.1 (10.05.2023)
+ * Bugfix für das Handling von unterdrückten PHP Fehlern
+ * Cleanup
+
 v11.0.0 (31.01.2023)
  * Unterstützung nur für TYPO3 Version 10.4 und 11.5
  * kompletten Legacy Code entfernt

@@ -27,14 +27,6 @@ declare(strict_types=1);
  * This copyright notice MUST APPEAR in all copies of the script!
  */
 
-// Extension Manager/Repository config file for ext: "t3sportstats"
-//
-// Auto generated 12-02-2008 16:47
-//
-// Manual updates:
-// Only the data in the array - anything else is removed by next write.
-// "version" and "dependencies" must not be touched!
-//
 $EM_CONF['t3rest'] = [
     'title' => 'REST for TYPO3',
     'description' => 'Provides a REST interface for TYPO3.',
@@ -42,7 +34,7 @@ $EM_CONF['t3rest'] = [
     'author' => 'Rene Nitzsche, Michael Wagner, Hannes Bochmann, Mario Seidel',
     'author_email' => 'dev@dmk-ebusiness.de',
     'author_company' => 'DMK E-BUSINESS GmbH',
-    'version' => '13.0.1',
+    'version' => '13.0.2',
     'state' => 'stable',
     'constraints' => [
         'depends' => [
